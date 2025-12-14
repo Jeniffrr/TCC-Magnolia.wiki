@@ -13,5 +13,5 @@ Certifique-se de ter instalado:
 
 ### 1. Clonar o Repositório
 ```bash
-git clone (https://github.com/Jeniffrr/TCC-Magnolia.git)
+git clone https://github.com/Jeniffrr/TCC-Magnolia.git
 cd tcc
